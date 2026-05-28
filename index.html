@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavanya Golla - Portfolio</title>
+    <!-- Tailwind CSS Script CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Imports -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              serif: ["Playfair Display", "serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-[#0A0A0C] text-white min-h-screen selection:bg-indigo-500 selection:text-white transition-colors duration-350">
+    <div class="max-w-5xl mx-auto px-6 py-12 md:py-20 lg:py-24">
+        
+        <!-- Header / Nav -->
+        <header class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-12 border-b border-white/5">
+            <div class="flex items-center gap-4">
+                
+                <div class="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center font-bold text-white text-2xl uppercase">
+                    L
+                </div>
+                
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight text-white">Lavanya Golla</h1>
+                    <span class="text-xs uppercase tracking-wider text-gray-400">Irving, Texas, United States (Open to Remote/Hybrid)</span>
+                </div>
+            </div>
+            
+            <div class="flex items-center flex-wrap gap-5 text-xs text-slate-400 font-medium">
+                <a href="#about" class="hover:underline text-gray-400">About</a>
+                <a href="#experience" class="hover:underline text-gray-400">Experience</a>
+                <a href="#projects" class="hover:underline text-gray-400">Projects</a>
+                <a href="#skills" class="hover:underline text-gray-400">Skills</a>
+                <a href="mailto:lavanya6398@gmail.com" class="px-5 py-2.5 text-xs font-bold uppercase tracking-wider rounded-full bg-white hover:bg-gray-205 text-black font-semibold transition-all">Contact</a>
+            </div>
+        </header>
+
+        <!-- Main Workspace split grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mt-16 items-start">
+            
+            <!-- Left Primary Bio / Projects -->
+            <div class="lg:col-span-7 space-y-16">
+                
+                <!-- About section -->
+                <section id="about" class="space-y-6">
+                    <div>
+                        <span class="px-3.5 py-1 border rounded-full text-[9px] uppercase font-bold tracking-widest bg-blue-500/10 text-blue-500 border-white/5">
+                            Highly Scalable Cloud Tech
+                        </span>
+                    </div>
+
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-black leading-[0.95] tracking-tighter uppercase text-white">
+                        CRAFTING <span class="text-blue-500">DIGITAL</span> EXPERIENCES.
+                    </h2>
+
+                    <p class="text-base leading-relaxed text-gray-400">
+                        Millions of transactions flow through distributed systems I've built — from large-scale platforms at Amazon to enterprise healthcare and financial systems people depend on every day. Full-stack engineer with 8 years of experience designing robust architectures across Java, Python, Node.js, React, Angular, and AWS/Azure/GCP clouds.
+                    </p>
+
+                    <div class="flex flex-wrap gap-3 pt-4">
+                        
+                        <a href="mailto:lavanya6398@gmail.com" class="flex items-center gap-2 px-4 py-2 rounded-xl border text-xs font-semibold bg-white/5 text-white border border-white/5">
+                            <span>lavanya6398@gmail.com</span>
+                        </a>
+                        
+                        <a href="https://linkedin.com/in/lavgolla" target="_blank" class="flex items-center gap-2 px-4 py-2 rounded-xl border text-xs font-semibold bg-white/5 text-white border border-white/5">
+                            <span>LinkedIn Profile</span>
+                        </a>
+                        
+                        <a href="https://github.com/lavanyagolla" target="_blank" class="flex items-center gap-2 px-4 py-2 rounded-xl border text-xs font-semibold bg-white/5 text-white border border-white/5">
+                            <span>GitHub Repository</span>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Featured Projects panel -->
+                <section id="projects" class="space-y-8">
+                    <div class="flex items-center justify-between border-b border-white/5 pb-3">
+                        <h3 class="text-xs font-bold uppercase tracking-widest text-blue-500">Featured Projects Showcase</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                       
+                        <div class="border p-6 rounded-2xl flex flex-col justify-between bg-[#16161A] border-white/5 transition-transform hover:scale-[1.01]">
+                            <div>
+                                <div class="flex items-center justify-between mb-4">
+                                    <span class="px-2.5 py-0.5 rounded text-[8px] uppercase font-bold tracking-wider bg-white/5 text-white border border-white/5">
+                                        Sole Creator
+                                    </span>
+                                </div>
+                                <h4 class="font-bold text-sm mb-2 text-white">Distributed Transaction Orchestrator</h4>
+                                <p class="text-xs leading-relaxed mb-4 text-gray-400">An advanced pipeline engine simulating high-scale Amazon level payment ledgers. Employs Kafka message streams and customizable retry-policies with visual telemetry monitors built in React & D3.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-1.5 mt-auto pt-4">
+                                <span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">React</span><span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">TypeScript</span><span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">Node.js</span><span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">Kafka</span><span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">D3.js</span>
+                            </div>
+                        </div>
+                       
+                        <div class="border p-6 rounded-2xl flex flex-col justify-between bg-[#16161A] border-white/5 transition-transform hover:scale-[1.01]">
+                            <div>
+                                <div class="flex items-center justify-between mb-4">
+                                    <span class="px-2.5 py-0.5 rounded text-[8px] uppercase font-bold tracking-wider bg-white/5 text-white border border-white/5">
+                                        Lead Architect
+                                    </span>
+                                </div>
+                                <h4 class="font-bold text-sm mb-2 text-white">Secure Health Claims Microservices</h4>
+                                <p class="text-xs leading-relaxed mb-4 text-gray-400">Rigorous patient diagnostic management pipeline implementing OAuth flow, HIPAA compliant payload encryption, and 99.99% active SLA tracking counters.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-1.5 mt-auto pt-4">
+                                <span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">Spring Boot</span><span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">Java</span><span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">Docker</span><span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">AWS</span><span class="px-2 py-0.5 rounded text-[8px] font-mono bg-white/5 text-white border border-white/5">PostgreSQL</span>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Right Column Expertise Timeline -->
+            <div class="lg:col-span-12 lg:col-span-5 space-y-8">
+                
+                <!-- Core Competencies -->
+                <div class="border p-6 rounded-3xl space-y-6 bg-[#16161A] border-white/5">
+                    <div>
+                        <h4 class="text-[10px] uppercase tracking-widest font-bold text-blue-500">Core Expertise</h4>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 pb-4 border-b border-white/5">
+                        <div>
+                            <div class="text-2xl font-black text-white">8+ Years</div>
+                            <div class="text-[9px] uppercase tracking-wider text-gray-400 font-bold">Industry Tenure</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-black text-white">100%</div>
+                            <div class="text-[9px] uppercase tracking-wider text-gray-400 font-bold">Reliable SLAs</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1.5 pt-2">
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>Node.js</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>Core Java & Spring Boot</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>Python</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>React</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>Angular</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>TypeScript</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>AWS Services</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>Google Cloud (GCP)</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: ">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #cbd5e1"></span>
+                            <span>Azure Cloud</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>Docker & Kubernetes</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>Kafka Event Pipelines</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>CI/CD & Git workflows</span>
+                        </span>
+                        
+                        <span class="px-2.5 py-1 rounded-lg text-[10px] border flex items-center gap-2 bg-white/5 text-white border border-white/5" style="border-color: #3b82f630">
+                            <span class="w-1.5 h-1.5 rounded-full" style="background-color: #3b82f6"></span>
+                            <span>AI-Assisted Dev (Claude/Copilot)</span>
+                        </span>
+                        
+                    </div>
+                </div>
+
+                <!-- Career timeline card -->
+                <div class="border p-6 rounded-3xl space-y-6 bg-[#16161A] border-white/5">
+                    <div>
+                        <h4 class="text-[10px] uppercase tracking-widest font-bold text-blue-500">Career Journey</h4>
+                    </div>
+
+                    <div class="space-y-6">
+                        
+                        <div class="flex gap-4 relative">
+                            <span class="absolute left-[19px] top-[30px] bottom-[-24px] w-[1px] bg-zinc-850"></span>
+                            <div class="text-[9px] font-mono w-10 shrink-0 uppercase text-gray-400 pt-1">Nov 2024</div>
+                            <div>
+                                <h4 class="text-xs font-bold leading-tight text-white">Software Developer</h4>
+                                <div class="text-[10px] font-semibold mt-0.5 text-blue-500">BIT Solutions, LLC</div>
+                                <p class="text-[10px] mt-2 leading-relaxed text-gray-400">Architected and engineered distributed messaging pipelines and Spring Boot microservices on cloud-native AWS environments supporting enterprise workloads.</p>
+                                <ul class="mt-2 space-y-1">
+                                    
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Architected and deployed 10+ Spring Boot microservices on AWS, applying high-performance patterns to maximize reliability and system maintainability.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Built event-driven transactional data lines using Kafka and Java, reducing telemetry processing system latency by 80% across production APIs.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Delivered 4-5 seamless production deployments per sprint leveraging Docker, Kubernetes containers, and automated Git/Jenkins pipelines.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 relative">
+                            <span class="absolute left-[19px] top-[30px] bottom-[-24px] w-[1px] bg-zinc-850"></span>
+                            <div class="text-[9px] font-mono w-10 shrink-0 uppercase text-gray-400 pt-1">May 2024</div>
+                            <div>
+                                <h4 class="text-xs font-bold leading-tight text-white">Software Development Engineer II</h4>
+                                <div class="text-[10px] font-semibold mt-0.5 text-blue-500">Amazon</div>
+                                <p class="text-[10px] mt-2 leading-relaxed text-gray-400">Scaled transactional compute architectures in core retail distributed pipelines, optimizing millisecond processing constraints across system-critical endpoints.</p>
+                                <ul class="mt-2 space-y-1">
+                                    
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Scaled and optimized 10+ distributed backend microservices processing millions of daily transactions, reducing p99 response latencies by 70% and maintaining 99.9% target SLA.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Mentored and guided standard team engineers on distributed designs and Java/API best practices, elevating sprint peer code review speeds.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Engineered zero-downtime deployment workflows using AWS, ECS and Kubernetes, severely reducing system failure exposure.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 relative">
+                            <span class="absolute left-[19px] top-[30px] bottom-[-24px] w-[1px] bg-zinc-850"></span>
+                            <div class="text-[9px] font-mono w-10 shrink-0 uppercase text-gray-400 pt-1">Aug 2023</div>
+                            <div>
+                                <h4 class="text-xs font-bold leading-tight text-white">Software Developer</h4>
+                                <div class="text-[10px] font-semibold mt-0.5 text-blue-500">Blue Cross Blue Shield of Michigan</div>
+                                <p class="text-[10px] mt-2 leading-relaxed text-gray-400">Maintained critical health insurance claims workflows in heavily regulated enterprise sectors with extreme compliance constraints.</p>
+                                <ul class="mt-2 space-y-1">
+                                    
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Reduced production system runtime failures and alerts by 50% across 5+ backend Spring Spring Boot microservices and medical provider dashboards.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Engineered fault-tolerant REST adapters with thorough validation models to handle over 80% of daily incoming insurance API query operations.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Sustained 85% strict service level SLAs regarding real-time claims and member services via deep telemetry analysis.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 relative">
+                            <span class="absolute left-[19px] top-[30px] bottom-[-24px] w-[1px] bg-zinc-850"></span>
+                            <div class="text-[9px] font-mono w-10 shrink-0 uppercase text-gray-400 pt-1">Dec 2022</div>
+                            <div>
+                                <h4 class="text-xs font-bold leading-tight text-white">Software Development Engineer</h4>
+                                <div class="text-[10px] font-semibold mt-0.5 text-blue-500">Amazon</div>
+                                <p class="text-[10px] mt-2 leading-relaxed text-gray-400">Contributed high-speed compute systems for backend core internal services handling large-scale commercial pipelines and engineering instrumentation.</p>
+                                <ul class="mt-2 space-y-1">
+                                    
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Increased critical API processing performance by 90% via structured query optimizations and strategic micro-caching layers.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Built full-stack React tooling and Java connectors to reduce developer operations workflows by 68%.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Elevated module test coverage ratios from 80% to 95% on 10+ core cloud services via JUnit framework patterns.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 relative">
+                            <span class="absolute left-[19px] top-[30px] bottom-[-24px] w-[1px] bg-zinc-850"></span>
+                            <div class="text-[9px] font-mono w-10 shrink-0 uppercase text-gray-400 pt-1">Aug 2022</div>
+                            <div>
+                                <h4 class="text-xs font-bold leading-tight text-white">Software Analyst</h4>
+                                <div class="text-[10px] font-semibold mt-0.5 text-blue-500">Teradata</div>
+                                <p class="text-[10px] mt-2 leading-relaxed text-gray-400">Optimized complex enterprise big-data querying pipelines for Fortune 500 financial and data streaming stakeholders.</p>
+                                <ul class="mt-2 space-y-1">
+                                    
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Streamlined legacy SQL and Python ETL querying processes, cutting average customer request durations by 60% on 80TB dataset volumes.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Collaborated in tightly coupled Scrum environments, ensuring consistent 80% feature deliveries each sprint iteration.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 relative">
+                            <span class="absolute left-[19px] top-[30px] bottom-[-24px] w-[1px] bg-zinc-850"></span>
+                            <div class="text-[9px] font-mono w-10 shrink-0 uppercase text-gray-400 pt-1">Sep 2019</div>
+                            <div>
+                                <h4 class="text-xs font-bold leading-tight text-white">Senior Software Engineer</h4>
+                                <div class="text-[10px] font-semibold mt-0.5 text-blue-500">Capgemini (Client: Vanguard)</div>
+                                <p class="text-[10px] mt-2 leading-relaxed text-gray-400">Led core infrastructure cloud migration projects for Vanguard's financial dashboards, handling multi-billion dollar client operations under strict zero-downtime requirements.</p>
+                                <ul class="mt-2 space-y-1">
+                                    
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Led zero-data-loss cloud migration of Vanguard's financial platform from AWS to GCP platforms across a collaborative 6-engineer pod.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Developed 20+ full-stack features using Java, Spring Boot, and React components, maintaining 85%+ sprint delivery performance.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Implemented high-throughput financial microservices, realizing 80% infrastructure savings.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 relative">
+                            
+                            <div class="text-[9px] font-mono w-10 shrink-0 uppercase text-gray-400 pt-1">Apr 2017</div>
+                            <div>
+                                <h4 class="text-xs font-bold leading-tight text-white">Developer</h4>
+                                <div class="text-[10px] font-semibold mt-0.5 text-blue-500">Vihati Techno Health PVT Ltd</div>
+                                <p class="text-[10px] mt-2 leading-relaxed text-gray-400">Authored multi-tenant backend software modules and high-fidelity views for clinical healthcare operators in Indian hospital networks.</p>
+                                <ul class="mt-2 space-y-1">
+                                    
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Built 5+ clinic administration applications in Java and Angular, shrinking hospital data entry workflows by 80%.</span>
+                                    </li>
+                                    <li class="text-[10px] text-gray-400 flex items-start gap-1">
+                                        <span class="text-indigo-400 mt-0.5">•</span>
+                                        <span class="flex-1">Configured robust patient chart exchange REST web services, dropping data interface exceptions by 89%.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                    <!-- Academic Journey section -->
+                    <div class="pt-6 border-t border-white/5 space-y-4">
+                        <h5 class="text-[10px] uppercase font-bold tracking-wider text-blue-500">Academic Credentials</h5>
+                        <div class="space-y-4">
+                            
+                            <div class="flex gap-3 text-left">
+                                <div class="p-1 rounded bg-zinc-800 text-zinc-400 self-start">
+                                    🎓
+                                </div>
+                                <div>
+                                    <div class="text-[11px] font-bold text-white">Avila University</div>
+                                    <div class="text-[10px] text-gray-400 mt-0.5">Masters in Business Administration &middot; Project Management</div>
+                                    <div class="text-[9px] font-mono text-zinc-500 mt-0.5">Jan 2024 - Jan 2026</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-3 text-left">
+                                <div class="p-1 rounded bg-zinc-800 text-zinc-400 self-start">
+                                    🎓
+                                </div>
+                                <div>
+                                    <div class="text-[11px] font-bold text-white">University of Central Missouri</div>
+                                    <div class="text-[10px] text-gray-400 mt-0.5">Master of Science &middot; Computer Science</div>
+                                    <div class="text-[9px] font-mono text-zinc-500 mt-0.5">Aug 2021 - Dec 2022</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-3 text-left">
+                                <div class="p-1 rounded bg-zinc-800 text-zinc-400 self-start">
+                                    🎓
+                                </div>
+                                <div>
+                                    <div class="text-[11px] font-bold text-white">BVRIT Hyderabad College of Engineering for Women</div>
+                                    <div class="text-[10px] text-gray-400 mt-0.5">Bachelor of Technology &middot; Electronics and Communication Engineering</div>
+                                    <div class="text-[9px] font-mono text-zinc-500 mt-0.5">2013 - 2017</div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <!-- Certifications if any -->
+                    
+                    <div class="pt-6 border-t border-white/5 space-y-3">
+                        <h5 class="text-[10px] uppercase font-bold tracking-wider text-blue-500">Credentials & Certs</h5>
+                        <div class="space-y-2">
+                            
+                            <div class="flex items-center justify-between text-xs">
+                                <span class="text-[10px] font-semibold text-white">React Summit US Active Contributor</span>
+                                <span class="text-[9px] text-zinc-500 font-mono">GitNation React Summit</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between text-xs">
+                                <span class="text-[10px] font-semibold text-white">Oracle Certified Associate, Java SE 8 Programmer</span>
+                                <span class="text-[9px] text-zinc-500 font-mono">Oracle Corporation</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between text-xs">
+                                <span class="text-[10px] font-semibold text-white">Business English Certificate Preliminary</span>
+                                <span class="text-[9px] text-zinc-500 font-mono">Cambridge Assessment English</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <!-- Footer line -->
+                    <div class="pt-6 border-t border-white/5 flex justify-between items-center text-[10px] text-zinc-500">
+                        <span>Irving, Texas, United States (Open to Remote/Hybrid)</span>
+                        <span>Generated by portfolio builder</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
